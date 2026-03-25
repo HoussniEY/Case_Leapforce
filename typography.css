@@ -1,0 +1,68 @@
+/* @import url('http://example.com/example_style.css'); */
+
+/***********************************************/
+/* CSS @imports must be at the top of the file */
+/* Add them above this section                 */
+/***********************************************/
+
+/*****************************************/
+/* Start your style declarations here    */
+/*****************************************/
+/* Algemene tekst */
+
+@font-face {
+  font-family: 'TT Commons';
+  src: url('TT Commons Pro Normal.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  font-family: 'TT Commons', sans-serif;
+  text-align: center;
+  color: #222;
+}
+
+/* Label */
+.label {
+  font-size: 14px;
+  color: #888;
+  display: block;
+  margin-bottom: 10px;
+}
+
+/* Hoofd titel */
+.cta-header h2 {
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+/* Beschrijving */
+.cta-header p {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* Button tekst */
+.cta-button {
+  font-size: 16px;
+  color: #c94c2c;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Card titel */
+.overlay h3 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+/* Card tekst */
+.overlay p {
+  font-size: 16px;
+  color: #ddd;
+}
