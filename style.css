@@ -1,0 +1,210 @@
+@font-face {
+  font-family: 'GT Alpina Condensed';
+  src: url('GTAlpina-CondLight.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+/* Container & Sectie */
+.cta-section-wrapper {
+  padding: 60px 20px;
+  background-color: #fff; /* Of de kleur van je site */
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Header boven de foto's */
+.cta-header {
+  font-family: 'TT Commons', sans-serif;
+  text-align: center;
+  margin-bottom: 40px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cta-label {
+  display: block;
+  font-size: 14px;
+  color: #666;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.cta-title {
+  font-size: 42px;
+  line-height: 1.2;
+  font-weight: 700;
+  color: #1a1a1a;
+  max-width: 30rem;
+  margin: -8px auto 16px auto;
+}
+
+/* Voor het specifieke serif/italic effect in de titel */
+.cta-title span {
+  font-family: 'GT Alpina Condensed', serif;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.cta-description {
+  font-size: 18px;
+  color: #4a4a4a;
+  margin-bottom: 24px;
+}
+
+.cta-button {
+  color: #BF564D; /* De koraalachtige kleur uit het voorbeeld */
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.cta-button::after {
+  content: '';
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  margin-left: 4px;
+  vertical-align: middle;
+
+  /* Use the SVG as a mask (the stencil) */
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M12 6L18 12L12 18' stroke='black' stroke-width='1.5' stroke-miterlimit='4.62023'/%3E%3Cpath d='M6 12L18 12' stroke='black' stroke-width='1.5' stroke-miterlimit='4.62023' stroke-linejoin='round'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M12 6L18 12L12 18' stroke='black' stroke-width='1.5' stroke-miterlimit='4.62023'/%3E%3Cpath d='M6 12L18 12' stroke='black' stroke-width='1.5' stroke-miterlimit='4.62023' stroke-linejoin='round'/%3E%3C/svg%3E");
+  
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+
+  /* This tells the mask to take the current text color */
+  background-color: currentColor;
+
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+/* Example: If the text changes on hover, the arrow follows automatically */
+.cta-button:hover {
+  color: #007bff; /* Or any color you want */
+}
+
+.cta-button:hover::after {
+  transform: translateX(4px);
+}
+
+
+/* De Grid met Foto's */
+.cta-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+@media (max-width: 767px) {
+  .cta-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.cta-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 4px; /* Subtiele afronding zoals in het screenshot */
+  aspect-ratio: 1 / 1.1; /* Maakt ze iets hoger dan breed */
+}
+
+.cta-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.cta-card:hover img {
+  transform: scale(1.08);
+}
+
+/* De Overlay op de foto */
+.text-wrapper {
+  max-width: 80%; /* Leaves space for the arrow on the right */
+  transition: transform 0.4s ease;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  justify-content: flex-end;
+  padding: 40px;
+  text-decoration: none;
+  background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.2) 50%, transparent 100%);
+  color: white;
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .overlay {
+    padding: 24px; /* Less padding on mobile */
+  }
+  
+  .text-wrapper {
+    max-width: 70%; /* More space for the arrow on small screens */
+  }
+
+  .overlay h3 {
+    font-size: 20px; /* Slightly smaller text */
+  }
+  
+  .overlay::after {
+    right: 24px;
+    bottom: 24px;
+    width: 32px;
+    height: 32px;
+  }
+}
+
+.overlay h3 {
+  font-size: 24px;
+  margin: 0 0 8px 0;
+  font-weight: 700;
+}
+
+.overlay p {
+  font-size: 16px;
+  margin: 0;
+  opacity: 0.9;
+}
+
+/* Het pijltje rechtsonder in de kaart (zoals in screenshot) */
+.overlay::after {
+  content: ''; 
+  position: absolute;
+  right: 40px;
+  bottom: 40px;
+  width: 40px;
+  height: 40px;
+  
+  /* Border is back! */
+  border: 1px solid rgba(255,255,255,0.5);
+  border-radius: 2px;
+  box-sizing: border-box;
+
+  /* Use a masked background to allow color inheritance */
+  background-image: url("data:image/svg+xml,%3Csvg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M12 6L18 12L12 18' stroke='white' stroke-width='1.5' stroke-miterlimit='4.62023'/%3E%3Cpath d='M6 12L18 12' stroke='white' stroke-width='1.5' stroke-miterlimit='4.62023' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 24px;
+
+  /* To inherit color perfectly, we use a brightness filter or keep the SVG white */
+  transition: all 0.2s ease;
+}
