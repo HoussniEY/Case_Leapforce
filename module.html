@@ -1,0 +1,51 @@
+<section class="cta-section-wrapper">
+  <div class="container">
+    
+    <header class="cta-header">
+      {# Label #}
+      {% if module.cta %}
+        <span class="cta-label">{{ module.cta }}</span>
+      {% endif %}
+      
+      {# Title #}
+      <h1 class="cta-title">
+        {{ module.title_before }}
+        <span>{{ module.title_emphasis }}</span>
+        {{ module.title_after }}
+      </h1>
+      
+      {# Description #}
+      {% if module.description %}
+        <div class="cta-description">
+          {{ module.description|safe }}
+        </div>
+      {% endif %}
+
+      {# Main Button #}
+      {% if module.main_button.url.href %}
+        <a href="{{ module.main_button.url.href }}" 
+           class="cta-button"
+           {% if module.main_button.open_in_new_tab %}target="_blank" rel="noopener"{% endif %}>
+          {{ module.button_text }}
+        </a>
+      {% endif %}
+    </header>
+
+    <div class="cta-grid">
+      {% for item in module.cta_blocks %}
+        <article class="cta-card">
+          {% if item.image.src %}
+            <img src="{{ item.image.src }}" alt="{{ item.image.alt }}">
+          {% endif %}
+          <a href="{{ item.card_link.url.href }}" class="overlay">
+            <div class="text-wrapper">
+              <h3>{{ item.card_title }}</h3>
+              <p>{{ item.card_text }}</p>
+            </div>
+          </a>
+        </article>
+      {% endfor %}
+    </div>
+
+  </div>
+</section>
