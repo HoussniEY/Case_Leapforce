@@ -1,0 +1,219 @@
+[
+ {
+  "type": "text",
+  "id": "10445249-ec77-e965-4644-c7214cecbfb0",
+  "validation_regex": "",
+  "label": "Text",
+  "name": "cta",
+  "default": "Label",
+  "help_text": "CTA Label",
+  "inline_help_text": "CTA Label"
+ },
+ {
+  "type": "text",
+  "id": "185d61d8-0cbd-c4a6-e53e-c86bbd867be1",
+  "validation_regex": "",
+  "label": "Text",
+  "name": "title_before",
+  "default": "Mandatory title about",
+  "placeholder": "Mandatory title about",
+  "inline_help_text": "Before"
+ },
+ {
+  "type": "text",
+  "id": "2eea55bc-ec5e-399f-aeac-81071958603f",
+  "validation_regex": "",
+  "label": "Text",
+  "name": "title_emphasis",
+  "default": "Call-To-Action",
+  "placeholder": "Call-To-Action",
+  "help_text": "Title emphasis",
+  "inline_help_text": "Title emphasis"
+ },
+ {
+  "type": "text",
+  "id": "b0bfd3a8-9010-2593-c3c5-27aa41cce38f",
+  "validation_regex": "",
+  "label": "Text",
+  "name": "title_after",
+  "default": "Here",
+  "placeholder": "Here",
+  "inline_help_text": "Title after emphasis",
+  "help_text": "Title after emphasis"
+ },
+ {
+  "type": "text",
+  "id": "506655b0-846f-4aa0-3030-7617325b1224",
+  "validation_regex": "",
+  "label": "Text",
+  "name": "description",
+  "default": " Optional body copy goes here.",
+  "inline_help_text": "description",
+  "help_text": "description"
+ },
+ {
+  "type": "link",
+  "id": "2e288a45-7de8-8586-ca69-b8ee893c6b9c",
+  "default": {
+   "url": {
+    "content_id": null,
+    "href": "https://www.youtube,com/",
+    "type": "EXTERNAL"
+   },
+   "open_in_new_tab": false,
+   "no_follow": false
+  },
+  "supported_types": [
+   "EXTERNAL",
+   "FILE",
+   "CONTENT",
+   "BLOG",
+   "PAYMENT",
+   "EMAIL_ADDRESS",
+   "PHONE_NUMBER"
+  ],
+  "label": "Link",
+  "name": "main_button",
+  "help_text": "Main button",
+  "inline_help_text": "Main button"
+ },
+ {
+  "type": "text",
+  "id": "014aa558-f839-7435-d6a2-8b6955f6b99e",
+  "validation_regex": "",
+  "label": "Text",
+  "name": "button_text",
+  "default": "Optional Button",
+  "placeholder": "",
+  "inline_help_text": "Optional Button",
+  "help_text": "Optional Button"
+ },
+ {
+  "type": "group",
+  "id": "439e6f36-20eb-a2b7-5b6b-9c58f7319109",
+  "label": "cta_blocks",
+  "children": [
+   {
+    "type": "image",
+    "id": "cfd5cfcd-e205-fc3b-6c39-ab008772f794",
+    "default": {
+     "size_type": "auto",
+     "src": "https://148072447.fs1.hubspotusercontent-eu1.net/hubfs/148072447/image1-1.jpg",
+     "alt": "image1-1",
+     "loading": "lazy",
+     "width": 869,
+     "height": 866,
+     "max_width": 869,
+     "max_height": 866
+    },
+    "resizable": true,
+    "responsive": true,
+    "show_loading": false,
+    "label": "Image",
+    "name": "image",
+    "help_text": "Cta Image",
+    "inline_help_text": "Cta Image"
+   },
+   {
+    "type": "link",
+    "id": "5a64c40d-79f8-05be-e53e-e56d6b119bb7",
+    "default": {
+     "url": {
+      "content_id": null,
+      "href": "https://google.com",
+      "type": "EXTERNAL"
+     },
+     "open_in_new_tab": false,
+     "no_follow": false
+    },
+    "supported_types": [
+     "EXTERNAL",
+     "FILE",
+     "CONTENT",
+     "BLOG",
+     "PAYMENT",
+     "EMAIL_ADDRESS",
+     "PHONE_NUMBER"
+    ],
+    "label": "Link",
+    "name": "card_link",
+    "inline_help_text": "Cta Link",
+    "help_text": "Cta Link"
+   },
+   {
+    "type": "text",
+    "id": "6e703772-30e5-c221-522d-0f2d8dcaf042",
+    "validation_regex": "",
+    "label": "Text",
+    "name": "card_title",
+    "default": "Title",
+    "help_text": "Overlay Title",
+    "inline_help_text": "Overlay Title"
+   },
+   {
+    "type": "text",
+    "id": "0cb64a54-5b51-ea13-65be-dafb446c387a",
+    "validation_regex": "",
+    "label": "Text",
+    "name": "card_text",
+    "default": "Supporting text about the call-to-action goes here.",
+    "inline_help_text": "Overlay Description",
+    "help_text": "Overlay Description"
+   }
+  ],
+  "name": "cta_blocks",
+  "default": [
+   {
+    "image": {
+     "size_type": "auto",
+     "src": "https://148072447.fs1.hubspotusercontent-eu1.net/hubfs/148072447/image1-1.jpg",
+     "alt": "image1-1",
+     "loading": "lazy",
+     "width": 869,
+     "height": 866,
+     "max_width": 869,
+     "max_height": 866
+    },
+    "card_link": {
+     "url": {
+      "content_id": null,
+      "href": "https://google.com",
+      "type": "EXTERNAL"
+     },
+     "open_in_new_tab": false,
+     "no_follow": false
+    },
+    "card_title": "Title",
+    "card_text": "Supporting text about the call-to-action goes here."
+   },
+   {
+    "image": {
+     "size_type": "auto",
+     "src": "https://148072447.fs1.hubspotusercontent-eu1.net/hubfs/148072447/image1-1.jpg",
+     "alt": "image1-1",
+     "loading": "lazy",
+     "width": 869,
+     "height": 866,
+     "max_width": 869,
+     "max_height": 866
+    },
+    "card_link": {
+     "url": {
+      "content_id": null,
+      "href": "https://google.com",
+      "type": "EXTERNAL"
+     },
+     "open_in_new_tab": false,
+     "no_follow": false
+    },
+    "card_title": "Title",
+    "card_text": "Supporting text about the call-to-action goes here."
+   }
+  ],
+  "occurrence": {
+   "min": 2,
+   "max": 5,
+   "default": 2
+  }
+ }
+]
